@@ -1,10 +1,52 @@
 {
-  "archivo": "SCE Fútbol · Historia de la Liga (Primera División)",
+  "archivo": "SCE Fútbol · Historia (Liga, Copa del Rey, Copa de Europa, Recopa y Copa de la UEFA)",
   "juego": "SCE Fútbol (Shadow Codes Estudio)",
   "repositorioJuego": "https://github.com/CaminoAlaMaestria/SCE-Futbol",
   "temporadasCubiertas": "1928-29 a 2025-26",
   "totalTemporadas": 98,
-  "nota": "Archivo histórico separado del juego para no saturarlo. En el juego las temporadas se desbloquean poco a poco: cada liga ganada abre una temporada histórica nueva, y las fuentes y anécdotas de cada temporada solo se ven al desbloquearla. Las cifras antiguas del Pichichi pueden variar según crónicas.",
+  "nota": "Historia temporada a temporada de 1928-29 a 2025-26: Liga (podio, puntos y pichichi) y campeones de Copa del Rey, Copa de Europa/Champions League, Recopa de Europa y Copa de la UEFA/Europa League. Cada competición aparece desde que existe: Copa de Europa desde 1955-56, Recopa de 1960-61 a 1998-99 y Copa de la UEFA desde 1971-72. En las temporadas de la Guerra Civil sin Liga tampoco hubo Copa oficial en 1936-37 y 1937-38. Desbloqueo en el juego: cada liga ganada abre 3 años de historia y la tercera de cada temporada/capítulo abre 4, total 10 años por temporada del juego (3+3+4). Las fuentes y anécdotas de cada año solo se ven cuando ese año está desbloqueado.",
+  "competiciones": [
+    {
+      "clave": "liga",
+      "nombre": "Liga (Primera División)",
+      "desde": "1928-29",
+      "hasta": "2025-26"
+    },
+    {
+      "clave": "copaDelRey",
+      "nombre": "Copa del Rey",
+      "desde": "1928-29",
+      "hasta": "2025-26",
+      "nota": "Sin edición oficial en 1936-37 y 1937-38"
+    },
+    {
+      "clave": "copaDeEuropa",
+      "nombre": "Copa de Europa / Champions League",
+      "desde": "1955-56",
+      "hasta": "2025-26"
+    },
+    {
+      "clave": "recopa",
+      "nombre": "Recopa de Europa",
+      "desde": "1960-61",
+      "hasta": "1998-99"
+    },
+    {
+      "clave": "copaUefa",
+      "nombre": "Copa de la UEFA / Europa League",
+      "desde": "1971-72",
+      "hasta": "2025-26"
+    }
+  ],
+  "desbloqueo": {
+    "regla": "3+3+4",
+    "descripcion": "Cada liga ganada desbloquea 3 años de historia; la tercera liga de cada temporada/capítulo desbloquea 4. Total: 10 años por temporada del juego.",
+    "anosPorLiga": [
+      3,
+      3,
+      4
+    ]
+  },
   "temporadas": [
     {
       "temporada": "1928-29",
@@ -24,7 +66,11 @@
         "sistema",
         "realMadrid",
         "realUnion"
-      ]
+      ],
+      "copaDelRey": "RCD Espanyol",
+      "copaDeEuropa": null,
+      "recopa": null,
+      "copaUefa": null
     },
     {
       "temporada": "1929-30",
@@ -42,7 +88,11 @@
       "anecdota": null,
       "fuentesExtra": [
         "sistema"
-      ]
+      ],
+      "copaDelRey": "Athletic Club",
+      "copaDeEuropa": null,
+      "recopa": null,
+      "copaUefa": null
     },
     {
       "temporada": "1930-31",
@@ -58,7 +108,11 @@
       "golesPichichi": 27,
       "novedad": "Triple empate arriba: Athletic, Racing y Real Sociedad terminan con 22 puntos y el título se decide por los desempates entre ellos.",
       "anecdota": null,
-      "fuentesExtra": []
+      "fuentesExtra": [],
+      "copaDelRey": "Athletic Club",
+      "copaDeEuropa": null,
+      "recopa": null,
+      "copaUefa": null
     },
     {
       "temporada": "1931-32",
@@ -77,7 +131,11 @@
       "fuentesExtra": [
         "realMadrid",
         "realUnion"
-      ]
+      ],
+      "copaDelRey": "Athletic Club",
+      "copaDeEuropa": null,
+      "recopa": null,
+      "copaUefa": null
     },
     {
       "temporada": "1932-33",
@@ -93,7 +151,11 @@
       "golesPichichi": 16,
       "novedad": null,
       "anecdota": null,
-      "fuentesExtra": []
+      "fuentesExtra": [],
+      "copaDelRey": "Athletic Club",
+      "copaDeEuropa": null,
+      "recopa": null,
+      "copaUefa": null
     },
     {
       "temporada": "1933-34",
@@ -109,7 +171,11 @@
       "golesPichichi": 27,
       "novedad": null,
       "anecdota": null,
-      "fuentesExtra": []
+      "fuentesExtra": [],
+      "copaDelRey": "Madrid FC",
+      "copaDeEuropa": null,
+      "recopa": null,
+      "copaUefa": null
     },
     {
       "temporada": "1934-35",
@@ -127,7 +193,11 @@
       "anecdota": null,
       "fuentesExtra": [
         "formato"
-      ]
+      ],
+      "copaDelRey": "Sevilla FC",
+      "copaDeEuropa": null,
+      "recopa": null,
+      "copaUefa": null
     },
     {
       "temporada": "1935-36",
@@ -143,7 +213,11 @@
       "golesPichichi": 27,
       "novedad": null,
       "anecdota": null,
-      "fuentesExtra": []
+      "fuentesExtra": [],
+      "copaDelRey": "Madrid FC",
+      "copaDeEuropa": null,
+      "recopa": null,
+      "copaUefa": null
     },
     {
       "temporada": "1936-37",
@@ -159,7 +233,11 @@
       "golesPichichi": null,
       "novedad": "Estalla la Guerra Civil y la Liga se suspende. No hay campeón ni pichichi: la competición no se disputó.",
       "anecdota": null,
-      "fuentesExtra": []
+      "fuentesExtra": [],
+      "copaDelRey": null,
+      "copaDeEuropa": null,
+      "recopa": null,
+      "copaUefa": null
     },
     {
       "temporada": "1937-38",
@@ -175,7 +253,11 @@
       "golesPichichi": null,
       "novedad": "Segunda temporada sin Liga por la Guerra Civil. El fútbol oficial nacional sigue parado.",
       "anecdota": null,
-      "fuentesExtra": []
+      "fuentesExtra": [],
+      "copaDelRey": null,
+      "copaDeEuropa": null,
+      "recopa": null,
+      "copaUefa": null
     },
     {
       "temporada": "1938-39",
@@ -191,7 +273,11 @@
       "golesPichichi": null,
       "novedad": "Tercera y última temporada suspendida por la Guerra Civil. La Liga volverá en la 1939-40.",
       "anecdota": null,
-      "fuentesExtra": []
+      "fuentesExtra": [],
+      "copaDelRey": "Sevilla FC",
+      "copaDeEuropa": null,
+      "recopa": null,
+      "copaUefa": null
     },
     {
       "temporada": "1939-40",
@@ -207,7 +293,11 @@
       "golesPichichi": 20,
       "novedad": "Vuelve la Liga tras la guerra, todavía con 12 equipos. Los nombres cuentan la época: el Atlético juega como Atlético Aviación tras fusionarse con el equipo del Ejército del Aire, y varios clubes figuran con denominaciones castellanizadas.",
       "anecdota": null,
-      "fuentesExtra": []
+      "fuentesExtra": [],
+      "copaDelRey": "RCD Espanyol",
+      "copaDeEuropa": null,
+      "recopa": null,
+      "copaUefa": null
     },
     {
       "temporada": "1940-41",
@@ -223,7 +313,11 @@
       "golesPichichi": 30,
       "novedad": null,
       "anecdota": null,
-      "fuentesExtra": []
+      "fuentesExtra": [],
+      "copaDelRey": "Valencia CF",
+      "copaDeEuropa": null,
+      "recopa": null,
+      "copaUefa": null
     },
     {
       "temporada": "1941-42",
@@ -241,7 +335,11 @@
       "anecdota": null,
       "fuentesExtra": [
         "formato"
-      ]
+      ],
+      "copaDelRey": "FC Barcelona",
+      "copaDeEuropa": null,
+      "recopa": null,
+      "copaUefa": null
     },
     {
       "temporada": "1942-43",
@@ -257,7 +355,11 @@
       "golesPichichi": 32,
       "novedad": "El Athletic suma su quinta Liga y se queda en propiedad el primer trofeo de la competición, que se entregaba a quien ganara cinco veces alternas o tres seguidas.",
       "anecdota": null,
-      "fuentesExtra": []
+      "fuentesExtra": [],
+      "copaDelRey": "Athletic Club",
+      "copaDeEuropa": null,
+      "recopa": null,
+      "copaUefa": null
     },
     {
       "temporada": "1943-44",
@@ -273,7 +375,11 @@
       "golesPichichi": 27,
       "novedad": null,
       "anecdota": null,
-      "fuentesExtra": []
+      "fuentesExtra": [],
+      "copaDelRey": "Athletic Club",
+      "copaDeEuropa": null,
+      "recopa": null,
+      "copaUefa": null
     },
     {
       "temporada": "1944-45",
@@ -289,7 +395,11 @@
       "golesPichichi": 19,
       "novedad": null,
       "anecdota": null,
-      "fuentesExtra": []
+      "fuentesExtra": [],
+      "copaDelRey": "Athletic Club",
+      "copaDeEuropa": null,
+      "recopa": null,
+      "copaUefa": null
     },
     {
       "temporada": "1945-46",
@@ -305,7 +415,11 @@
       "golesPichichi": 24,
       "novedad": "El Sevilla gana su única Liga, por un punto sobre el Barcelona.",
       "anecdota": null,
-      "fuentesExtra": []
+      "fuentesExtra": [],
+      "copaDelRey": "Real Madrid",
+      "copaDeEuropa": null,
+      "recopa": null,
+      "copaUefa": null
     },
     {
       "temporada": "1946-47",
@@ -321,7 +435,11 @@
       "golesPichichi": 34,
       "novedad": null,
       "anecdota": null,
-      "fuentesExtra": []
+      "fuentesExtra": [],
+      "copaDelRey": "Real Madrid",
+      "copaDeEuropa": null,
+      "recopa": null,
+      "copaUefa": null
     },
     {
       "temporada": "1947-48",
@@ -337,7 +455,11 @@
       "golesPichichi": 23,
       "novedad": "El Atlético deja de llamarse Atlético Aviación y recupera el nombre de Atlético de Madrid.",
       "anecdota": null,
-      "fuentesExtra": []
+      "fuentesExtra": [],
+      "copaDelRey": "Sevilla FC",
+      "copaDeEuropa": null,
+      "recopa": null,
+      "copaUefa": null
     },
     {
       "temporada": "1948-49",
@@ -353,7 +475,11 @@
       "golesPichichi": 28,
       "novedad": null,
       "anecdota": null,
-      "fuentesExtra": []
+      "fuentesExtra": [],
+      "copaDelRey": "Valencia CF",
+      "copaDeEuropa": null,
+      "recopa": null,
+      "copaUefa": null
     },
     {
       "temporada": "1949-50",
@@ -369,7 +495,11 @@
       "golesPichichi": 25,
       "novedad": null,
       "anecdota": null,
-      "fuentesExtra": []
+      "fuentesExtra": [],
+      "copaDelRey": "Athletic Club",
+      "copaDeEuropa": null,
+      "recopa": null,
+      "copaUefa": null
     },
     {
       "temporada": "1950-51",
@@ -387,7 +517,11 @@
       "anecdota": null,
       "fuentesExtra": [
         "formato"
-      ]
+      ],
+      "copaDelRey": "FC Barcelona",
+      "copaDeEuropa": null,
+      "recopa": null,
+      "copaUefa": null
     },
     {
       "temporada": "1951-52",
@@ -403,7 +537,11 @@
       "golesPichichi": 28,
       "novedad": null,
       "anecdota": null,
-      "fuentesExtra": []
+      "fuentesExtra": [],
+      "copaDelRey": "FC Barcelona",
+      "copaDeEuropa": null,
+      "recopa": null,
+      "copaUefa": null
     },
     {
       "temporada": "1952-53",
@@ -419,7 +557,11 @@
       "golesPichichi": 24,
       "novedad": "Se entrega por primera vez el Trofeo Pichichi de Marca al máximo goleador; el primero en recibirlo es Telmo Zarra. Los ganadores anteriores se reconocieron después, de forma simbólica.",
       "anecdota": null,
-      "fuentesExtra": []
+      "fuentesExtra": [],
+      "copaDelRey": "FC Barcelona",
+      "copaDeEuropa": null,
+      "recopa": null,
+      "copaUefa": null
     },
     {
       "temporada": "1953-54",
@@ -435,7 +577,11 @@
       "golesPichichi": 27,
       "novedad": "Llega Alfredo Di Stéfano al Real Madrid y empieza la etapa grande del club blanco, que no ganaba la Liga desde 1933.",
       "anecdota": null,
-      "fuentesExtra": []
+      "fuentesExtra": [],
+      "copaDelRey": "Valencia CF",
+      "copaDeEuropa": null,
+      "recopa": null,
+      "copaUefa": null
     },
     {
       "temporada": "1954-55",
@@ -451,7 +597,11 @@
       "golesPichichi": 28,
       "novedad": null,
       "anecdota": null,
-      "fuentesExtra": []
+      "fuentesExtra": [],
+      "copaDelRey": "Athletic Club",
+      "copaDeEuropa": null,
+      "recopa": null,
+      "copaUefa": null
     },
     {
       "temporada": "1955-56",
@@ -467,7 +617,11 @@
       "golesPichichi": 24,
       "novedad": null,
       "anecdota": null,
-      "fuentesExtra": []
+      "fuentesExtra": [],
+      "copaDelRey": "Athletic Club",
+      "copaDeEuropa": "Real Madrid",
+      "recopa": null,
+      "copaUefa": null
     },
     {
       "temporada": "1956-57",
@@ -483,7 +637,11 @@
       "golesPichichi": 31,
       "novedad": null,
       "anecdota": null,
-      "fuentesExtra": []
+      "fuentesExtra": [],
+      "copaDelRey": "FC Barcelona",
+      "copaDeEuropa": "Real Madrid",
+      "recopa": null,
+      "copaUefa": null
     },
     {
       "temporada": "1957-58",
@@ -499,7 +657,11 @@
       "golesPichichi": 19,
       "novedad": "Pichichi compartido entre tres: Di Stéfano, Ricardo Alós y Manuel Badenes, con solo 19 goles cada uno.",
       "anecdota": null,
-      "fuentesExtra": []
+      "fuentesExtra": [],
+      "copaDelRey": "Athletic Club",
+      "copaDeEuropa": "Real Madrid",
+      "recopa": null,
+      "copaUefa": null
     },
     {
       "temporada": "1958-59",
@@ -515,7 +677,11 @@
       "golesPichichi": 23,
       "novedad": null,
       "anecdota": null,
-      "fuentesExtra": []
+      "fuentesExtra": [],
+      "copaDelRey": "FC Barcelona",
+      "copaDeEuropa": "Real Madrid",
+      "recopa": null,
+      "copaUefa": null
     },
     {
       "temporada": "1959-60",
@@ -531,7 +697,11 @@
       "golesPichichi": 26,
       "novedad": "Barcelona y Real Madrid empatan a 46 puntos y el título se lo lleva el Barcelona por el desempate.",
       "anecdota": null,
-      "fuentesExtra": []
+      "fuentesExtra": [],
+      "copaDelRey": "Atlético de Madrid",
+      "copaDeEuropa": "Real Madrid",
+      "recopa": null,
+      "copaUefa": null
     },
     {
       "temporada": "1960-61",
@@ -547,7 +717,11 @@
       "golesPichichi": 27,
       "novedad": "El Real Madrid suma 52 de 60 puntos posibles, con la victoria a dos puntos, y empieza su racha de cinco Ligas seguidas.",
       "anecdota": null,
-      "fuentesExtra": []
+      "fuentesExtra": [],
+      "copaDelRey": "Atlético de Madrid",
+      "copaDeEuropa": "SL Benfica",
+      "recopa": "ACF Fiorentina",
+      "copaUefa": null
     },
     {
       "temporada": "1961-62",
@@ -563,7 +737,11 @@
       "golesPichichi": 25,
       "novedad": null,
       "anecdota": null,
-      "fuentesExtra": []
+      "fuentesExtra": [],
+      "copaDelRey": "Real Madrid",
+      "copaDeEuropa": "SL Benfica",
+      "recopa": "Atlético de Madrid",
+      "copaUefa": null
     },
     {
       "temporada": "1962-63",
@@ -581,7 +759,11 @@
       "anecdota": null,
       "fuentesExtra": [
         "extranjeros"
-      ]
+      ],
+      "copaDelRey": "FC Barcelona",
+      "copaDeEuropa": "AC Milan",
+      "recopa": "Tottenham Hotspur",
+      "copaUefa": null
     },
     {
       "temporada": "1963-64",
@@ -597,7 +779,11 @@
       "golesPichichi": 20,
       "novedad": null,
       "anecdota": null,
-      "fuentesExtra": []
+      "fuentesExtra": [],
+      "copaDelRey": "Real Zaragoza",
+      "copaDeEuropa": "Inter de Milán",
+      "recopa": "Sporting CP",
+      "copaUefa": null
     },
     {
       "temporada": "1964-65",
@@ -613,7 +799,11 @@
       "golesPichichi": 25,
       "novedad": "El Real Madrid completa cinco Ligas consecutivas, de la 1960-61 a la 1964-65.",
       "anecdota": null,
-      "fuentesExtra": []
+      "fuentesExtra": [],
+      "copaDelRey": "Atlético de Madrid",
+      "copaDeEuropa": "Inter de Milán",
+      "recopa": "West Ham United",
+      "copaUefa": null
     },
     {
       "temporada": "1965-66",
@@ -629,7 +819,11 @@
       "golesPichichi": 19,
       "novedad": null,
       "anecdota": null,
-      "fuentesExtra": []
+      "fuentesExtra": [],
+      "copaDelRey": "Real Zaragoza",
+      "copaDeEuropa": "Real Madrid",
+      "recopa": "Borussia Dortmund",
+      "copaUefa": null
     },
     {
       "temporada": "1966-67",
@@ -645,7 +839,11 @@
       "golesPichichi": 24,
       "novedad": null,
       "anecdota": null,
-      "fuentesExtra": []
+      "fuentesExtra": [],
+      "copaDelRey": "Valencia CF",
+      "copaDeEuropa": "Celtic FC",
+      "recopa": "Bayern de Múnich",
+      "copaUefa": null
     },
     {
       "temporada": "1967-68",
@@ -661,7 +859,11 @@
       "golesPichichi": 22,
       "novedad": null,
       "anecdota": null,
-      "fuentesExtra": []
+      "fuentesExtra": [],
+      "copaDelRey": "FC Barcelona",
+      "copaDeEuropa": "Manchester United",
+      "recopa": "AC Milan",
+      "copaUefa": null
     },
     {
       "temporada": "1968-69",
@@ -677,7 +879,11 @@
       "golesPichichi": 14,
       "novedad": "El pichichi más bajo de la historia: Amancio y Gárate lo comparten con 14 goles. La UD Las Palmas es subcampeona.",
       "anecdota": null,
-      "fuentesExtra": []
+      "fuentesExtra": [],
+      "copaDelRey": "Athletic Club",
+      "copaDeEuropa": "AC Milan",
+      "recopa": "Slovan Bratislava",
+      "copaUefa": null
     },
     {
       "temporada": "1969-70",
@@ -693,7 +899,11 @@
       "golesPichichi": 16,
       "novedad": null,
       "anecdota": null,
-      "fuentesExtra": []
+      "fuentesExtra": [],
+      "copaDelRey": "Real Madrid",
+      "copaDeEuropa": "Feyenoord",
+      "recopa": "Manchester City",
+      "copaUefa": null
     },
     {
       "temporada": "1970-71",
@@ -709,7 +919,11 @@
       "golesPichichi": 17,
       "novedad": "Valencia y Barcelona empatan a 43 puntos y el campeón es el Valencia por el desempate.",
       "anecdota": null,
-      "fuentesExtra": []
+      "fuentesExtra": [],
+      "copaDelRey": "FC Barcelona",
+      "copaDeEuropa": "Ajax",
+      "recopa": "Chelsea FC",
+      "copaUefa": null
     },
     {
       "temporada": "1971-72",
@@ -727,7 +941,11 @@
       "anecdota": null,
       "fuentesExtra": [
         "formato"
-      ]
+      ],
+      "copaDelRey": "Atlético de Madrid",
+      "copaDeEuropa": "Ajax",
+      "recopa": "Rangers FC",
+      "copaUefa": "Tottenham Hotspur"
     },
     {
       "temporada": "1972-73",
@@ -745,7 +963,11 @@
       "anecdota": "Esta temporada nace el álbum de cromos de la Liga tal como lo conocemos: Ediciones Este publica el primero, con los jugadores de Primera para pegar con cola. Pero los cromos de fútbol en España venían de mucho antes, de cuando ni existía la Liga: hacia 1915 la editorial barcelonesa Tiket editó el «Álbum de Foot-Ball», con unos 54 cromos de equipos y jugadas que se conseguían con el chocolate Amatller. Antes de eso ya circulaban postales y cromos troquelados que explicaban cómo se jugaba a aquel deporte nuevo.",
       "fuentesExtra": [
         "cromos"
-      ]
+      ],
+      "copaDelRey": "Athletic Club",
+      "copaDeEuropa": "Ajax",
+      "recopa": "AC Milan",
+      "copaUefa": "Liverpool FC"
     },
     {
       "temporada": "1973-74",
@@ -763,7 +985,11 @@
       "anecdota": null,
       "fuentesExtra": [
         "extranjeros"
-      ]
+      ],
+      "copaDelRey": "Real Madrid",
+      "copaDeEuropa": "Bayern de Múnich",
+      "recopa": "1. FC Magdeburg",
+      "copaUefa": "Feyenoord"
     },
     {
       "temporada": "1974-75",
@@ -779,7 +1005,11 @@
       "golesPichichi": 19,
       "novedad": null,
       "anecdota": null,
-      "fuentesExtra": []
+      "fuentesExtra": [],
+      "copaDelRey": "Real Madrid",
+      "copaDeEuropa": "Bayern de Múnich",
+      "recopa": "Dinamo de Kiev",
+      "copaUefa": "Borussia Mönchengladbach"
     },
     {
       "temporada": "1975-76",
@@ -795,7 +1025,11 @@
       "golesPichichi": 21,
       "novedad": null,
       "anecdota": null,
-      "fuentesExtra": []
+      "fuentesExtra": [],
+      "copaDelRey": "Atlético de Madrid",
+      "copaDeEuropa": "Bayern de Múnich",
+      "recopa": "RSC Anderlecht",
+      "copaUefa": "Liverpool FC"
     },
     {
       "temporada": "1976-77",
@@ -811,7 +1045,11 @@
       "golesPichichi": 24,
       "novedad": null,
       "anecdota": null,
-      "fuentesExtra": []
+      "fuentesExtra": [],
+      "copaDelRey": "Real Betis",
+      "copaDeEuropa": "Liverpool FC",
+      "recopa": "Hamburger SV",
+      "copaUefa": "Juventus"
     },
     {
       "temporada": "1977-78",
@@ -827,7 +1065,11 @@
       "golesPichichi": 28,
       "novedad": null,
       "anecdota": null,
-      "fuentesExtra": []
+      "fuentesExtra": [],
+      "copaDelRey": "FC Barcelona",
+      "copaDeEuropa": "Liverpool FC",
+      "recopa": "RSC Anderlecht",
+      "copaUefa": "PSV Eindhoven"
     },
     {
       "temporada": "1978-79",
@@ -843,7 +1085,11 @@
       "golesPichichi": 29,
       "novedad": null,
       "anecdota": null,
-      "fuentesExtra": []
+      "fuentesExtra": [],
+      "copaDelRey": "Valencia CF",
+      "copaDeEuropa": "Nottingham Forest",
+      "recopa": "FC Barcelona",
+      "copaUefa": "Borussia Mönchengladbach"
     },
     {
       "temporada": "1979-80",
@@ -859,7 +1105,11 @@
       "golesPichichi": 24,
       "novedad": "La Real Sociedad pelea el título hasta el final y queda a un punto del Real Madrid, con Quini como pichichi en el Sporting.",
       "anecdota": null,
-      "fuentesExtra": []
+      "fuentesExtra": [],
+      "copaDelRey": "Real Madrid",
+      "copaDeEuropa": "Nottingham Forest",
+      "recopa": "Valencia CF",
+      "copaUefa": "Eintracht Frankfurt"
     },
     {
       "temporada": "1980-81",
@@ -875,7 +1125,11 @@
       "golesPichichi": 20,
       "novedad": "Primera Liga de la Real Sociedad, empatada a puntos con el Real Madrid y campeona por el desempate.",
       "anecdota": null,
-      "fuentesExtra": []
+      "fuentesExtra": [],
+      "copaDelRey": "FC Barcelona",
+      "copaDeEuropa": "Liverpool FC",
+      "recopa": "Dinamo Tbilisi",
+      "copaUefa": "Ipswich Town"
     },
     {
       "temporada": "1981-82",
@@ -891,7 +1145,11 @@
       "golesPichichi": 26,
       "novedad": null,
       "anecdota": null,
-      "fuentesExtra": []
+      "fuentesExtra": [],
+      "copaDelRey": "Real Madrid",
+      "copaDeEuropa": "Aston Villa",
+      "recopa": "FC Barcelona",
+      "copaUefa": "IFK Göteborg"
     },
     {
       "temporada": "1982-83",
@@ -907,7 +1165,11 @@
       "golesPichichi": 20,
       "novedad": "La temporada arranca después del Mundial de España 1982. El Athletic, con su filosofía de cantera, gana la Liga.",
       "anecdota": null,
-      "fuentesExtra": []
+      "fuentesExtra": [],
+      "copaDelRey": "FC Barcelona",
+      "copaDeEuropa": "Hamburger SV",
+      "recopa": "Aberdeen FC",
+      "copaUefa": "RSC Anderlecht"
     },
     {
       "temporada": "1983-84",
@@ -923,7 +1185,11 @@
       "golesPichichi": 17,
       "novedad": "Final apretadísimo: Athletic y Real Madrid empatan a 49 puntos y el Barcelona queda a uno. Campeón, el Athletic por el desempate.",
       "anecdota": null,
-      "fuentesExtra": []
+      "fuentesExtra": [],
+      "copaDelRey": "Athletic Club",
+      "copaDeEuropa": "Liverpool FC",
+      "recopa": "Juventus",
+      "copaUefa": "Tottenham Hotspur"
     },
     {
       "temporada": "1984-85",
@@ -939,7 +1205,11 @@
       "golesPichichi": 19,
       "novedad": "La organización pasa de la Federación a la Liga Nacional de Fútbol Profesional, la actual LaLiga, creada por los clubes.",
       "anecdota": null,
-      "fuentesExtra": []
+      "fuentesExtra": [],
+      "copaDelRey": "Atlético de Madrid",
+      "copaDeEuropa": "Juventus",
+      "recopa": "Everton FC",
+      "copaUefa": "Real Madrid"
     },
     {
       "temporada": "1985-86",
@@ -955,7 +1225,11 @@
       "golesPichichi": 22,
       "novedad": null,
       "anecdota": null,
-      "fuentesExtra": []
+      "fuentesExtra": [],
+      "copaDelRey": "Real Zaragoza",
+      "copaDeEuropa": "Steaua de Bucarest",
+      "recopa": "Dinamo de Kiev",
+      "copaUefa": "Real Madrid"
     },
     {
       "temporada": "1986-87",
@@ -971,7 +1245,11 @@
       "golesPichichi": 34,
       "novedad": "Experimento único: tras la liga regular se juega una segunda fase por grupos, hasta 44 jornadas, la temporada más larga de la historia. No se repitió.",
       "anecdota": null,
-      "fuentesExtra": []
+      "fuentesExtra": [],
+      "copaDelRey": "Real Sociedad",
+      "copaDeEuropa": "FC Porto",
+      "recopa": "Ajax",
+      "copaUefa": "IFK Göteborg"
     },
     {
       "temporada": "1987-88",
@@ -989,7 +1267,11 @@
       "anecdota": null,
       "fuentesExtra": [
         "formato"
-      ]
+      ],
+      "copaDelRey": "FC Barcelona",
+      "copaDeEuropa": "PSV Eindhoven",
+      "recopa": "KV Mechelen",
+      "copaUefa": "Bayer Leverkusen"
     },
     {
       "temporada": "1988-89",
@@ -1005,7 +1287,11 @@
       "golesPichichi": 35,
       "novedad": null,
       "anecdota": null,
-      "fuentesExtra": []
+      "fuentesExtra": [],
+      "copaDelRey": "Real Madrid",
+      "copaDeEuropa": "AC Milan",
+      "recopa": "FC Barcelona",
+      "copaUefa": "SSC Napoli"
     },
     {
       "temporada": "1989-90",
@@ -1021,7 +1307,11 @@
       "golesPichichi": 38,
       "novedad": null,
       "anecdota": null,
-      "fuentesExtra": []
+      "fuentesExtra": [],
+      "copaDelRey": "FC Barcelona",
+      "copaDeEuropa": "AC Milan",
+      "recopa": "Sampdoria",
+      "copaUefa": "Juventus"
     },
     {
       "temporada": "1990-91",
@@ -1037,7 +1327,11 @@
       "golesPichichi": 19,
       "novedad": "Empieza el ciclo del Dream Team de Cruyff: cuatro Ligas seguidas del Barcelona.",
       "anecdota": null,
-      "fuentesExtra": []
+      "fuentesExtra": [],
+      "copaDelRey": "Atlético de Madrid",
+      "copaDeEuropa": "Estrella Roja",
+      "recopa": "Manchester United",
+      "copaUefa": "Inter de Milán"
     },
     {
       "temporada": "1991-92",
@@ -1053,7 +1347,11 @@
       "golesPichichi": 27,
       "novedad": "El Real Madrid pierde la Liga en la última jornada en Tenerife y el Barcelona se la lleva.",
       "anecdota": null,
-      "fuentesExtra": []
+      "fuentesExtra": [],
+      "copaDelRey": "Atlético de Madrid",
+      "copaDeEuropa": "FC Barcelona",
+      "recopa": "Werder Bremen",
+      "copaUefa": "Ajax"
     },
     {
       "temporada": "1992-93",
@@ -1069,7 +1367,11 @@
       "golesPichichi": 29,
       "novedad": "Se repite la historia: el Madrid vuelve a caer en Tenerife en la última jornada y el Barcelona gana su tercera Liga seguida.",
       "anecdota": null,
-      "fuentesExtra": []
+      "fuentesExtra": [],
+      "copaDelRey": "Real Madrid",
+      "copaDeEuropa": "Olympique de Marsella",
+      "recopa": "Parma AC",
+      "copaUefa": "Juventus"
     },
     {
       "temporada": "1993-94",
@@ -1085,7 +1387,11 @@
       "golesPichichi": 30,
       "novedad": "Última jornada de infarto: el Deportivo empata a puntos con el Barcelona, pero falla un penalti en el descuento contra el Valencia y el título viaja a Barcelona.",
       "anecdota": null,
-      "fuentesExtra": []
+      "fuentesExtra": [],
+      "copaDelRey": "Real Zaragoza",
+      "copaDeEuropa": "AC Milan",
+      "recopa": "Arsenal FC",
+      "copaUefa": "Inter de Milán"
     },
     {
       "temporada": "1994-95",
@@ -1101,7 +1407,11 @@
       "golesPichichi": 28,
       "novedad": null,
       "anecdota": null,
-      "fuentesExtra": []
+      "fuentesExtra": [],
+      "copaDelRey": "Deportivo de La Coruña",
+      "copaDeEuropa": "Ajax",
+      "recopa": "Real Zaragoza",
+      "copaUefa": "Parma AC"
     },
     {
       "temporada": "1995-96",
@@ -1120,7 +1430,11 @@
       "fuentesExtra": [
         "tresPuntos",
         "formato"
-      ]
+      ],
+      "copaDelRey": "Atlético de Madrid",
+      "copaDeEuropa": "Juventus",
+      "recopa": "Paris Saint-Germain",
+      "copaUefa": "Bayern de Múnich"
     },
     {
       "temporada": "1996-97",
@@ -1136,7 +1450,11 @@
       "golesPichichi": 34,
       "novedad": "Segunda liga de 22 equipos, la llamada Liga de las Estrellas tras la sentencia Bosman: Ronaldo marca 34 goles con el Barcelona, pero el campeón es el Real Madrid.",
       "anecdota": null,
-      "fuentesExtra": []
+      "fuentesExtra": [],
+      "copaDelRey": "FC Barcelona",
+      "copaDeEuropa": "Borussia Dortmund",
+      "recopa": "FC Barcelona",
+      "copaUefa": "Schalke 04"
     },
     {
       "temporada": "1997-98",
@@ -1154,7 +1472,11 @@
       "anecdota": null,
       "fuentesExtra": [
         "formato"
-      ]
+      ],
+      "copaDelRey": "FC Barcelona",
+      "copaDeEuropa": "Real Madrid",
+      "recopa": "Chelsea FC",
+      "copaUefa": "Inter de Milán"
     },
     {
       "temporada": "1998-99",
@@ -1170,7 +1492,11 @@
       "golesPichichi": 25,
       "novedad": null,
       "anecdota": null,
-      "fuentesExtra": []
+      "fuentesExtra": [],
+      "copaDelRey": "Valencia CF",
+      "copaDeEuropa": "Manchester United",
+      "recopa": "SS Lazio",
+      "copaUefa": "Parma AC"
     },
     {
       "temporada": "1999-00",
@@ -1186,7 +1512,11 @@
       "golesPichichi": 27,
       "novedad": "El Deportivo gana su única Liga. Además desaparece la promoción y pasan a ser tres los ascensos y descensos directos entre Primera y Segunda.",
       "anecdota": null,
-      "fuentesExtra": []
+      "fuentesExtra": [],
+      "copaDelRey": "RCD Espanyol",
+      "copaDeEuropa": "Real Madrid",
+      "recopa": null,
+      "copaUefa": "Galatasaray"
     },
     {
       "temporada": "2000-01",
@@ -1202,7 +1532,11 @@
       "golesPichichi": 24,
       "novedad": null,
       "anecdota": null,
-      "fuentesExtra": []
+      "fuentesExtra": [],
+      "copaDelRey": "Real Zaragoza",
+      "copaDeEuropa": "Bayern de Múnich",
+      "recopa": null,
+      "copaUefa": "Liverpool FC"
     },
     {
       "temporada": "2001-02",
@@ -1218,7 +1552,11 @@
       "golesPichichi": 21,
       "novedad": null,
       "anecdota": null,
-      "fuentesExtra": []
+      "fuentesExtra": [],
+      "copaDelRey": "Deportivo de La Coruña",
+      "copaDeEuropa": "Real Madrid",
+      "recopa": null,
+      "copaUefa": "Feyenoord"
     },
     {
       "temporada": "2002-03",
@@ -1234,7 +1572,11 @@
       "golesPichichi": 29,
       "novedad": null,
       "anecdota": null,
-      "fuentesExtra": []
+      "fuentesExtra": [],
+      "copaDelRey": "RCD Mallorca",
+      "copaDeEuropa": "AC Milan",
+      "recopa": null,
+      "copaUefa": "FC Porto"
     },
     {
       "temporada": "2003-04",
@@ -1250,7 +1592,11 @@
       "golesPichichi": 24,
       "novedad": null,
       "anecdota": null,
-      "fuentesExtra": []
+      "fuentesExtra": [],
+      "copaDelRey": "Real Zaragoza",
+      "copaDeEuropa": "FC Porto",
+      "recopa": null,
+      "copaUefa": "Valencia CF"
     },
     {
       "temporada": "2004-05",
@@ -1266,7 +1612,11 @@
       "golesPichichi": 25,
       "novedad": null,
       "anecdota": null,
-      "fuentesExtra": []
+      "fuentesExtra": [],
+      "copaDelRey": "Real Betis",
+      "copaDeEuropa": "Liverpool FC",
+      "recopa": null,
+      "copaUefa": "CSKA Moscú"
     },
     {
       "temporada": "2005-06",
@@ -1282,7 +1632,11 @@
       "golesPichichi": 26,
       "novedad": null,
       "anecdota": null,
-      "fuentesExtra": []
+      "fuentesExtra": [],
+      "copaDelRey": "RCD Espanyol",
+      "copaDeEuropa": "FC Barcelona",
+      "recopa": null,
+      "copaUefa": "Sevilla FC"
     },
     {
       "temporada": "2006-07",
@@ -1298,7 +1652,11 @@
       "golesPichichi": 25,
       "novedad": "Real Madrid y Barcelona empatan a 76 puntos y el Madrid es campeón por los duelos directos.",
       "anecdota": null,
-      "fuentesExtra": []
+      "fuentesExtra": [],
+      "copaDelRey": "Sevilla FC",
+      "copaDeEuropa": "AC Milan",
+      "recopa": null,
+      "copaUefa": "Sevilla FC"
     },
     {
       "temporada": "2007-08",
@@ -1314,7 +1672,11 @@
       "golesPichichi": 27,
       "novedad": null,
       "anecdota": null,
-      "fuentesExtra": []
+      "fuentesExtra": [],
+      "copaDelRey": "Valencia CF",
+      "copaDeEuropa": "Manchester United",
+      "recopa": null,
+      "copaUefa": "Zenit San Petersburgo"
     },
     {
       "temporada": "2008-09",
@@ -1330,7 +1692,11 @@
       "golesPichichi": 32,
       "novedad": "Llega Guardiola al banquillo del Barcelona y gana Liga, Copa y Champions en su primera temporada.",
       "anecdota": null,
-      "fuentesExtra": []
+      "fuentesExtra": [],
+      "copaDelRey": "FC Barcelona",
+      "copaDeEuropa": "FC Barcelona",
+      "recopa": null,
+      "copaUefa": "Shakhtar Donetsk"
     },
     {
       "temporada": "2009-10",
@@ -1346,7 +1712,11 @@
       "golesPichichi": 34,
       "novedad": "El Barcelona suma 99 puntos y el Real Madrid 96: la pelea de los dos grandes dispara las cifras de la Liga.",
       "anecdota": null,
-      "fuentesExtra": []
+      "fuentesExtra": [],
+      "copaDelRey": "Sevilla FC",
+      "copaDeEuropa": "Inter de Milán",
+      "recopa": null,
+      "copaUefa": "Atlético de Madrid"
     },
     {
       "temporada": "2010-11",
@@ -1362,7 +1732,11 @@
       "golesPichichi": 41,
       "novedad": "Cristiano Ronaldo marca 41 goles y supera por primera vez la barrera de los 40 en una temporada.",
       "anecdota": null,
-      "fuentesExtra": []
+      "fuentesExtra": [],
+      "copaDelRey": "Real Madrid",
+      "copaDeEuropa": "FC Barcelona",
+      "recopa": null,
+      "copaUefa": "FC Porto"
     },
     {
       "temporada": "2011-12",
@@ -1378,7 +1752,11 @@
       "golesPichichi": 50,
       "novedad": "El Real Madrid llega a los 100 puntos y Messi marca 50 goles, el récord histórico de una temporada.",
       "anecdota": null,
-      "fuentesExtra": []
+      "fuentesExtra": [],
+      "copaDelRey": "FC Barcelona",
+      "copaDeEuropa": "Chelsea FC",
+      "recopa": null,
+      "copaUefa": "Atlético de Madrid"
     },
     {
       "temporada": "2012-13",
@@ -1394,7 +1772,11 @@
       "golesPichichi": 46,
       "novedad": "El Barcelona iguala el récord de 100 puntos.",
       "anecdota": null,
-      "fuentesExtra": []
+      "fuentesExtra": [],
+      "copaDelRey": "Atlético de Madrid",
+      "copaDeEuropa": "Bayern de Múnich",
+      "recopa": null,
+      "copaUefa": "Chelsea FC"
     },
     {
       "temporada": "2013-14",
@@ -1410,7 +1792,11 @@
       "golesPichichi": 31,
       "novedad": "El Atlético rompe el duopolio de Madrid y Barcelona y gana la Liga empatando en el Camp Nou en la última jornada.",
       "anecdota": null,
-      "fuentesExtra": []
+      "fuentesExtra": [],
+      "copaDelRey": "Real Madrid",
+      "copaDeEuropa": "Real Madrid",
+      "recopa": null,
+      "copaUefa": "Sevilla FC"
     },
     {
       "temporada": "2014-15",
@@ -1426,7 +1812,11 @@
       "golesPichichi": 48,
       "novedad": "Cristiano Ronaldo marca 48 goles, pero la Liga es del Barcelona.",
       "anecdota": null,
-      "fuentesExtra": []
+      "fuentesExtra": [],
+      "copaDelRey": "FC Barcelona",
+      "copaDeEuropa": "FC Barcelona",
+      "recopa": null,
+      "copaUefa": "Sevilla FC"
     },
     {
       "temporada": "2015-16",
@@ -1442,7 +1832,11 @@
       "golesPichichi": 40,
       "novedad": "Luis Suárez, con 40 goles, rompe la racha de pichichis de Messi y Cristiano Ronaldo.",
       "anecdota": null,
-      "fuentesExtra": []
+      "fuentesExtra": [],
+      "copaDelRey": "FC Barcelona",
+      "copaDeEuropa": "Real Madrid",
+      "recopa": null,
+      "copaUefa": "Sevilla FC"
     },
     {
       "temporada": "2016-17",
@@ -1458,7 +1852,11 @@
       "golesPichichi": 37,
       "novedad": null,
       "anecdota": null,
-      "fuentesExtra": []
+      "fuentesExtra": [],
+      "copaDelRey": "FC Barcelona",
+      "copaDeEuropa": "Real Madrid",
+      "recopa": null,
+      "copaUefa": "Manchester United"
     },
     {
       "temporada": "2017-18",
@@ -1474,7 +1872,11 @@
       "golesPichichi": 34,
       "novedad": "El Barcelona está 36 jornadas sin perder y solo cae en la penúltima, ya campeón.",
       "anecdota": null,
-      "fuentesExtra": []
+      "fuentesExtra": [],
+      "copaDelRey": "FC Barcelona",
+      "copaDeEuropa": "Real Madrid",
+      "recopa": null,
+      "copaUefa": "Atlético de Madrid"
     },
     {
       "temporada": "2018-19",
@@ -1492,7 +1894,11 @@
       "anecdota": null,
       "fuentesExtra": [
         "varLiga"
-      ]
+      ],
+      "copaDelRey": "Valencia CF",
+      "copaDeEuropa": "Liverpool FC",
+      "recopa": null,
+      "copaUefa": "Chelsea FC"
     },
     {
       "temporada": "2019-20",
@@ -1508,7 +1914,11 @@
       "golesPichichi": 25,
       "novedad": "La pandemia de COVID-19 para la Liga en marzo; se reanuda en junio, a puerta cerrada y con cinco cambios por equipo.",
       "anecdota": null,
-      "fuentesExtra": []
+      "fuentesExtra": [],
+      "copaDelRey": "Real Sociedad",
+      "copaDeEuropa": "Bayern de Múnich",
+      "recopa": null,
+      "copaUefa": "Sevilla FC"
     },
     {
       "temporada": "2020-21",
@@ -1524,7 +1934,11 @@
       "golesPichichi": 30,
       "novedad": "Temporada marcada por la pandemia, con los estadios vacíos casi todo el curso y el inicio retrasado a septiembre. Campeón, el Atlético.",
       "anecdota": null,
-      "fuentesExtra": []
+      "fuentesExtra": [],
+      "copaDelRey": "FC Barcelona",
+      "copaDeEuropa": "Chelsea FC",
+      "recopa": null,
+      "copaUefa": "Villarreal CF"
     },
     {
       "temporada": "2021-22",
@@ -1540,7 +1954,11 @@
       "golesPichichi": 27,
       "novedad": "Messi deja el Barcelona en verano y Benzema se lleva el pichichi con el Real Madrid campeón.",
       "anecdota": null,
-      "fuentesExtra": []
+      "fuentesExtra": [],
+      "copaDelRey": "Real Betis",
+      "copaDeEuropa": "Real Madrid",
+      "recopa": null,
+      "copaUefa": "Eintracht Frankfurt"
     },
     {
       "temporada": "2022-23",
@@ -1556,7 +1974,11 @@
       "golesPichichi": 23,
       "novedad": "La Liga se para en noviembre y diciembre por el Mundial de Catar, el primero en invierno. Lewandowski es el pichichi.",
       "anecdota": null,
-      "fuentesExtra": []
+      "fuentesExtra": [],
+      "copaDelRey": "Real Madrid",
+      "copaDeEuropa": "Manchester City",
+      "recopa": null,
+      "copaUefa": "Sevilla FC"
     },
     {
       "temporada": "2023-24",
@@ -1572,7 +1994,11 @@
       "golesPichichi": 24,
       "novedad": "La Primera pasa a llamarse comercialmente LaLiga EA Sports. El Girona es tercero y su delantero Dovbyk gana el pichichi.",
       "anecdota": null,
-      "fuentesExtra": []
+      "fuentesExtra": [],
+      "copaDelRey": "Athletic Club",
+      "copaDeEuropa": "Real Madrid",
+      "recopa": null,
+      "copaUefa": "Atalanta"
     },
     {
       "temporada": "2024-25",
@@ -1588,7 +2014,11 @@
       "golesPichichi": 31,
       "novedad": "Llega Kylian Mbappé al Real Madrid y se estrena el fuera de juego semiautomático. La Liga es del Barcelona y el pichichi, de Mbappé.",
       "anecdota": null,
-      "fuentesExtra": []
+      "fuentesExtra": [],
+      "copaDelRey": "FC Barcelona",
+      "copaDeEuropa": "Paris Saint-Germain",
+      "recopa": null,
+      "copaUefa": "Tottenham Hotspur"
     },
     {
       "temporada": "2025-26",
@@ -1606,7 +2036,11 @@
       "anecdota": null,
       "fuentesExtra": [
         "ultima"
-      ]
+      ],
+      "copaDelRey": "Real Sociedad",
+      "copaDeEuropa": "Paris Saint-Germain",
+      "recopa": null,
+      "copaUefa": "Aston Villa"
     }
   ],
   "fuentes": [
@@ -1669,6 +2103,26 @@
       "clave": "cromos",
       "titulo": "Cuadernos de Fútbol: el primer álbum de cromos de fútbol en España (1915)",
       "url": "https://www.cuadernosdefutbol.com/2011/01/el-primer-album-de-cromos/"
+    },
+    {
+      "clave": "copaDelRey",
+      "titulo": "Palmarés de la Copa del Rey: listado de ganadores por año (LaLiga)",
+      "url": "https://www.laliga.com/noticias/palmares-copa-del-rey"
+    },
+    {
+      "clave": "copaDeEuropa",
+      "titulo": "Champions League: cada final, campeones por año (ESPN)",
+      "url": "https://www.espn.cl/futbol/champions-league/nota/_/id/16673458/champions-league-cada-final-por-ano-historia-copa-de-europa"
+    },
+    {
+      "clave": "recopa",
+      "titulo": "Recopa de Europa: palmarés de campeones por temporada",
+      "url": "https://news.bet365.es/es-es/article/recopa-de-europa-uefa-cup-winners-cup-campeones-datos-historicos-legado/2026022411274494782"
+    },
+    {
+      "clave": "copaUefa",
+      "titulo": "Ganadores de la Copa de la UEFA / Europa League por temporada",
+      "url": "https://www.topendsports.com/es/deportes/futbol/uefa-europa-league/ganadores.htm"
     }
   ]
 }
